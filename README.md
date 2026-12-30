@@ -244,3 +244,7 @@ that has the operator role. Agent installers stay behind auth (they carry join k
 See [deploy/README.md](deploy/README.md) — build + push the image to your
 registry and run the relay behind a TLS ingress (WebSocket-friendly timeouts),
 with the operator/agent tokens injected from your secret store.
+
+## Author and license
+
+Author: Sergei Ivliev ([@siriusfreak](https://github.com/siriusfreak)). Released under the [MIT License](LICENSE).
